@@ -1,0 +1,7 @@
+name: xciro-hello
+on: push
+jobs:
+  hi:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo HELLO_XCIRO_18979
